@@ -1,3 +1,4 @@
+# This repo uses Paddle (PaddleOCR) and Docling for PDF OCR.
 def main():
     print("Hello from pdf-ocr!")
 
